@@ -10,7 +10,13 @@ By [v-braun - viktor-braun.de](https://viktor-braun.de).
 </p>
 
 
-## Description
+## Enpass Preview for Alfred 5
+
+On macOS with Go, Python 3, and Xcode Command Line Tools installed, run `python3 workflow/build.py` to build `dist/Enpass Preview.alfredworkflow` for the current Mac. It uses `enpl`, searches titles inside Alfred, and copies only the selected field. See the [setup and security notes](workflow/USAGE.md) before importing. Start with a disposable vault.
+
+The original `enp` workflow below is retained for reference only. It is not the preview and can pass vault passwords and field values through Alfred.
+
+## Original workflow description
 Search wihin Enpass for Logins.
 
 Unfortunatley Enpass does not provide any APIs for developers.
@@ -22,7 +28,7 @@ The Password is not stored in clear text, it is persistent within the keychain a
 This is why you may need to enter your password "sometimes".
 
 
-## Installation
+## Original workflow installation (archived)
 
 Download the workflow [here](https://github.com/v-braun/alfred-enpass/raw/main/workflow-releases/Search%20Enpass.alfredworkflow)
 
